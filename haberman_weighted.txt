@@ -1,0 +1,38 @@
+Loaded Haberman: N=306, features=3 | Device=cuda
+
+Fold 1 | BCE Acc: 0.7097 (F1: 0.8163) | SqrtCorr Acc: 0.7903 (F1: 0.8660) [best={'gamma': 0.1, 'k': 20}]
+Fold 2 | BCE Acc: 0.6721 (F1: 0.7917) | SqrtCorr Acc: 0.6885 (F1: 0.8000) [best={'gamma': 0.5, 'k': None}]
+Fold 3 | BCE Acc: 0.7213 (F1: 0.8211) | SqrtCorr Acc: 0.7705 (F1: 0.8542) [best={'gamma': 0.1, 'k': 20}]
+Fold 4 | BCE Acc: 0.7049 (F1: 0.8163) | SqrtCorr Acc: 0.7049 (F1: 0.8163) [best={'gamma': 100.0, 'k': None}]
+Fold 5 | BCE Acc: 0.7377 (F1: 0.8333) | SqrtCorr Acc: 0.7541 (F1: 0.8454) [best={'gamma': 0.01, 'k': 10}]
+
+=================================================================
+Standard BCE Loss       -> Accuracy: 0.7091 ± 0.0217 | F1: 0.8157
+Sqrt Correlation Loss   -> Accuracy: 0.7417 ± 0.0388 | F1: 0.8364
+=================================================================
+Loaded Haberman: N=306, features=3 | Device=cuda
+
+Fold 1 | BCE Acc: 0.6935 (F1: 0.7957) | SqrtCorr Acc: 0.6774 (F1: 0.7872) [best={'gamma': 0.5, 'k': None}]
+Fold 2 | BCE Acc: 0.7377 (F1: 0.8400) | SqrtCorr Acc: 0.7377 (F1: 0.8400) [best={'gamma': 100.0, 'k': None}]
+Fold 3 | BCE Acc: 0.6557 (F1: 0.7789) | SqrtCorr Acc: 0.7049 (F1: 0.8125) [best={'gamma': 0.5, 'k': 2}]
+Fold 4 | BCE Acc: 0.7377 (F1: 0.8333) | SqrtCorr Acc: 0.7705 (F1: 0.8571) [best={'gamma': 0.5, 'k': None}]
+Fold 5 | BCE Acc: 0.7213 (F1: 0.8211) | SqrtCorr Acc: 0.7541 (F1: 0.8454) [best={'gamma': 0.1, 'k': 2}]
+
+=================================================================
+Standard BCE Loss       -> Accuracy: 0.7092 ± 0.0312 | F1: 0.8138
+Sqrt Correlation Loss   -> Accuracy: 0.7289 ± 0.0337 | F1: 0.8284
+=================================================================
+Loaded Haberman: N=306, features=3 | Device=cuda
+
+Fold 1 | BCE Acc: 0.7097 (F1: 0.8125) | SqrtCorr Acc: 0.6774 (F1: 0.7917) [best={'gamma': 0.01, 'k': 10}]
+Fold 2 | BCE Acc: 0.7213 (F1: 0.8211) | SqrtCorr Acc: 0.7049 (F1: 0.8000) [best={'gamma': 0.5, 'k': None}]
+Fold 3 | BCE Acc: 0.7541 (F1: 0.8485) | SqrtCorr Acc: 0.7705 (F1: 0.8571) [best={'gamma': 0.5, 'k': None}]
+Fold 4 | BCE Acc: 0.6721 (F1: 0.7959) | SqrtCorr Acc: 0.6885 (F1: 0.8081) [best={'gamma': 0.5, 'k': None}]
+Fold 5 | BCE Acc: 0.7377 (F1: 0.8431) | SqrtCorr Acc: 0.7541 (F1: 0.8485) [best={'gamma': 0.1, 'k': 2}]
+
+=================================================================
+Standard BCE Loss       -> Accuracy: 0.7190 ± 0.0278 | F1: 0.8242
+Sqrt Correlation Loss   -> Accuracy: 0.7191 ± 0.0367 | F1: 0.8211
+=================================================================
+Mean BCE accuracy =  0.7124449145073154
+Mean Corr accuracy =  0.7298959985898114
