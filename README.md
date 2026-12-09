@@ -1,6 +1,6 @@
-Welcome to the SqrtLoss repository!
+# Welcome to the SqrtLoss repository!
 
-Please setup a conda environment with the required packages:
+## Please setup a conda environment with the required packages:
 
   conda install numpy
 
@@ -10,7 +10,7 @@ Please setup a conda environment with the required packages:
 
   pip install scikit-learn
 
-and then run the experiments: 
+## and then run the experiments: 
 
   sh exp.sh
   
