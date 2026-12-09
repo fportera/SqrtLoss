@@ -16,5 +16,4 @@
   
   sh exp_mnist.sh
 
-
-I have a doubt: is it correct the Nested Cross Validation we have implemented for the comparison of the standard BCE loss with the Sqrt correlation loss? 
+### I have a doubt: is it correct the Nested Cross Validation we have implemented for the comparison of the standard BCE loss with the Sqrt correlation loss? 
